@@ -1,0 +1,101 @@
+body {
+  background-color: #f4f6f9;
+
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar-custom {
+  background-color: #0d6efd;
+}
+
+/* TITLES */
+
+.dashboard-title {
+  color: #0d6efd;
+
+  font-weight: bold;
+}
+
+/* HERO SECTION */
+
+.hero-section {
+  background: linear-gradient(135deg, #0d6efd, #4b8dff);
+
+  color: white;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  margin-bottom: 30px;
+}
+
+/* CARDS */
+
+.slot-card {
+  border: none;
+
+  border-radius: 15px;
+
+  transition: 0.3s;
+}
+
+.slot-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* BADGES */
+
+.available-badge {
+  background-color: green;
+
+  padding: 8px;
+}
+
+.booked-badge {
+  background-color: red;
+
+  padding: 8px;
+}
+
+/* DASHBOARD STATS */
+
+.stats-card {
+  border-radius: 15px;
+
+  color: white;
+
+  padding: 20px;
+
+  text-align: center;
+}
+
+.stats-blue {
+  background-color: #0d6efd;
+}
+
+.stats-green {
+  background-color: green;
+}
+
+.stats-red {
+  background-color: red;
+}
+
+/* FOOTER */
+
+.footer {
+  background-color: #0d6efd;
+
+  color: white;
+
+  padding: 15px;
+
+  text-align: center;
+
+  margin-top: 50px;
+}
