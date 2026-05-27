@@ -31,14 +31,14 @@ function Login() {
       const response = await API.post(
         "/auth/login",
 
-        formData
+        formData,
       );
 
       // STORE TOKEN
       localStorage.setItem(
         "token",
 
-        response.data.token
+        response.data.token,
       );
 
       // REDIRECT
